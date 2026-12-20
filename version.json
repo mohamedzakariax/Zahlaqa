@@ -1,13 +1,13 @@
 {
-  "versionCode": 5,
-  "versionName": "1.1.1",
-  "url": "https://github.com/mohamedzakariax/Zahlaqa/releases/download/v1.1.1/Zahlaqa-1.1.1.apk",
-  "size": 2612104,
+  "versionCode": 8,
+  "versionName": "1.3.0",
+  "url": "https://github.com/mohamedzakariax/Zahlaqa/releases/download/v1.3.0/Zahlaqa-1.3.0.apk",
+  "size": 2645031,
   "notes": [
-    "واجهة مطابقة للموك اب بالكامل مع دعم RTL",
-    "عربي وإنجليزي من الإعدادات",
-    "صفحات: حول، سياسة الخصوصية، سياسة الاستخدام",
-    "أيقونات جديدة للشريط السفلي",
-    "الإعدادات بقت بتتحفظ"
+    "متصفح جوه التطبيق تحمّل منه الصفحة اللي فيها",
+    "وضع فاتح وغامق من الإعدادات",
+    "اختيار اللغة من قايمة",
+    "تحميل من إنستجرام",
+    "شكل جديد باللوجو الجديد وخط أكبر"
   ]
 }
