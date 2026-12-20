@@ -1,11 +1,13 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "url": "https://github.com/mohamedzakariax/zahlaqa/releases/download/v1.1.0/Zahlaqa-1.1.0.apk",
-  "size": 2419309,
+  "versionCode": 5,
+  "versionName": "1.1.1",
+  "url": "https://github.com/mohamedzakariax/Zahlaqa/releases/download/v1.1.1/Zahlaqa-1.1.1.apk",
+  "size": 2612104,
   "notes": [
-    "محرك يوتيوب — بيحل اللينك وينزّل الملف",
-    "تحديث من جوه التطبيق",
-    "شاشات native بالكامل"
+    "واجهة مطابقة للموك اب بالكامل مع دعم RTL",
+    "عربي وإنجليزي من الإعدادات",
+    "صفحات: حول، سياسة الخصوصية، سياسة الاستخدام",
+    "أيقونات جديدة للشريط السفلي",
+    "الإعدادات بقت بتتحفظ"
   ]
 }
